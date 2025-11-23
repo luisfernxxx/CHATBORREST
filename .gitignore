@@ -1,0 +1,34 @@
+# Ignorar node_modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignorar archivos de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos de logs
+logs/
+*.log
+
+# Ignorar archivos de coverage
+coverage/
+
+# Ignorar dist
+dist/
+build/
+
+# Ignorar IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

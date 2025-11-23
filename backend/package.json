@@ -1,0 +1,38 @@
+{
+  "name": "restaurant-backend",
+  "version": "1.0.0",
+  "description": "Backend del sistema de restaurante con Socket.io y MongoDB",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node scripts/seedDatabase.js",
+    "seed:mesas": "node seedMesas.js",
+    "seed:usuarios": "node seedUsuarios.js"
+  },
+  "keywords": [
+    "restaurant",
+    "socket.io",
+    "mongodb",
+    "express",
+    "ollama"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "socket.io": "^4.6.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

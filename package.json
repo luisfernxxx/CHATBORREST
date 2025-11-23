@@ -1,0 +1,30 @@
+{
+  "name": "restaurant-system",
+  "version": "1.0.0",
+  "description": "Sistema completo de restaurante - MERN Stack",
+  "type": "module",
+  "scripts": {
+    "dev-all": "concurrently --kill-others-on-fail \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:ollama\"",
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:ollama": "ollama serve",
+    "open:tabs": "node scripts/open-tabs.js",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "seed": "cd backend && npm run seed",
+    "start": "node backend/server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "open": "^11.0.0"
+  },
+  "keywords": [
+    "restaurant",
+    "mern",
+    "socket.io",
+    "react",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
